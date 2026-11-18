@@ -117,6 +117,19 @@ a.gcard:hover{border-color:var(--gold)}
 .doc th{background:#f3f0fc;white-space:nowrap}
 .doc .prob th,.doc .prob td{text-align:center}
 .doc caption{font-weight:700;text-align:left;padding:4px 0}
+/* 확률 정보 (11-18, 사장님 "너무 한번에 많이 나오는데 … 항목별로 나눠져 있으면"): each 항목 a row that opens; a 항목 of many tables opens by 뽑기 레벨 */
+.doc .phint{color:#7a7499;font-size:14.5px;margin:.2em 0 1em}
+.doc details.psec{border:1px solid #dcd6f3;border-radius:12px;margin:10px 0;background:#fff;overflow:hidden}
+.doc details.psec>summary{list-style:none;cursor:pointer;padding:15px 44px 15px 16px;font-size:17px;font-weight:700;position:relative;background:#f7f5fd}
+.doc details.psec>summary::-webkit-details-marker,.doc details.psub>summary::-webkit-details-marker{display:none}
+.doc details.psec>summary::after,.doc details.psub>summary::after{content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;border-right:2px solid #7a7499;border-bottom:2px solid #7a7499;transform:translateY(-70%) rotate(45deg);transition:transform .15s}
+.doc details[open].psec>summary::after,.doc details[open].psub>summary::after{transform:translateY(-30%) rotate(-135deg)}
+.doc details[open].psec>summary{border-bottom:1px solid #dcd6f3}
+.doc .pbody{padding:6px 16px 14px}
+.doc details.psub{border:1px solid #e7e3f6;border-radius:9px;margin:8px 0}
+.doc details.psub>summary{list-style:none;cursor:pointer;padding:11px 40px 11px 13px;font-size:15px;font-weight:700;position:relative}
+.doc details.psub>.tbl{margin:0 10px 10px}
+.doc .pnum{display:inline-block;min-width:26px;color:#6b4fd8}
 /* footer */
 footer{background:#0a0919;border-top:1px solid rgba(255,255,255,.06);padding:36px 0 48px;color:var(--mute);font-size:13.5px}
 .flinks{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:16px}
