@@ -22,7 +22,7 @@
 <details class="psec"><summary><span class="pnum">1</span>확률형 아이템과 가격</summary><div class="pbody"><p>장비 뽑기와 소환수 뽑기가 있습니다. 두 뽑기는 같은 확률표를 쓰고, 뽑기 레벨과 천장은 따로 셉니다.</p>
 <p>1회 뽑기: 보석 100 · 11회 뽑기: 보석 1,000 · 11회 뽑기권 1장 = 11회 뽑기 1번.</p>
 <p>11회 뽑기는 1회 뽑기를 11번 하는 것과 같습니다(한 번 한 번 따로 정하고, 천장과 뽑기 레벨에 모두 셉니다).</p>
-<p>신화 등급은 뽑기로 나오지 않습니다(0%). 같은 장비·소환수 5개를 합성해서만 만들 수 있습니다.</p>
+<p>신화 등급은 뽑기로 나오지 않습니다(0%). 같은 장비·소환수 5개를 합성해서만 만들 수 있습니다. 합성은 확률로 성공합니다(15장).</p>
 <p>매일 상점의 골드 뽑기: 장비 뽑기 · 소환수 뽑기를 하루 1번씩 골드로 10회 뽑습니다. 확률은 뽑기 레벨과 관계없이 늘 2장의 'Lv1' 줄이고 장비는 1티어만 나옵니다(아이템별 확률은 5장 · 6장의 뽑기 레벨 1 표와 같습니다). 골드 뽑기는 뽑기 레벨과 천장에 세지 않고, 천장 뽑기도 없습니다.</p>
 <p>매일 상점의 신비한 상자: 골드로 하루 10개까지 사서 가방에서 엽니다. 나오는 것과 확률은 13장에 있습니다.</p>
 <p>사냥 장비: 탑의 일반 몬스터가 가끔 낮은 등급 장비를 떨어뜨립니다(하루 10개까지). 확률은 14장에 있습니다.</p>
@@ -121,9 +121,14 @@
 <p>하루에 10개까지 떨어집니다. 그날 몫을 다 받은 뒤에 잡은 몬스터는 세지 않습니다.</p>
 <p>떨어지는 장비는 1티어이고, 부위(지팡이 · 로브 · 모자 · 반지)는 같은 확률로 정해집니다. 등급은 아래 표와 같습니다. 영웅 등급부터는 사냥에서 나오지 않습니다(0%).</p>
 <div class="tbl"><table><caption>장비 하나가 떨어질 때</caption><tr><th>등급</th><th>확률</th></tr><tr><td>일반</td><td>62%</td></tr><tr><td>고급</td><td>30%</td></tr><tr><td>희귀</td><td>8%</td></tr></table></div></div></details>
-<details class="psec"><summary><span class="pnum">15</span>알려 드립니다</summary><div class="pbody"><p>확률은 소수점 아래를 반올림해 보여 드립니다(뽑기 레벨별 등급표 · 티어표는 둘째 자리까지, 그 밖의 표는 넷째 자리까지). 게임 안 뽑기 창의 '확률 안내' · '아이템별 확률', 강화 창의 확률표와 같은 숫자입니다.</p>
+<details class="psec"><summary><span class="pnum">15</span>합성 확률</summary><div class="pbody"><p>같은 장비 5개(소환수는 같은 소환수 5마리)로 한 등급 위 1개를 만드는 합성은 아래 표의 확률로 성공합니다. 실패하면 넣은 5개가 모두 사라지고 아무것도 받지 않습니다. 장비와 소환수는 같은 확률입니다.</p>
+<p>여러 번 합성하면 한 번 한 번 따로 정합니다. 실패가 쌓여도 다음 확률은 오르지 않습니다(천장 없음).</p>
+<p>[모두 합성]은 영웅 등급을 만드는 합성까지만 합니다. 그보다 높은 등급을 만드는 합성은 합성 칸에 직접 넣었을 때만 합니다.</p>
+<div class="tbl"><table><tr><th>합성</th><th>성공</th><th>실패</th></tr><tr><td>일반 → 고급</td><td>90%</td><td>10%</td></tr><tr><td>고급 → 희귀</td><td>70%</td><td>30%</td></tr><tr><td>희귀 → 영웅</td><td>50%</td><td>50%</td></tr><tr><td>영웅 → 전설</td><td>20%</td><td>80%</td></tr><tr><td>전설 → 신화</td><td>5%</td><td>95%</td></tr></table></div></div></details>
+<details class="psec"><summary><span class="pnum">16</span>알려 드립니다</summary><div class="pbody"><p>확률은 소수점 아래를 반올림해 보여 드립니다(뽑기 레벨별 등급표 · 티어표는 둘째 자리까지, 그 밖의 표는 넷째 자리까지). 게임 안 뽑기 창의 '확률 안내' · '아이템별 확률', 강화 창의 확률표와 같은 숫자입니다.</p>
 <p>뽑기 · 원소의 가호 · 마법 부여 · 신비한 상자는 서버에서 정합니다. 확률을 바꿀 때는 바꾸기 전에 게임과 이 페이지에 먼저 알려 드립니다.</p>
-<p>사냥 장비는 기기에서 정합니다. 서버는 하루에 떨어질 수 있는 양을 넘지 않는지 확인합니다.</p></div></details>
+<p>사냥 장비는 기기에서 정합니다. 서버는 하루에 떨어질 수 있는 양을 넘지 않는지 확인합니다.</p>
+<p>합성의 성공 · 실패는 기기에서 정합니다.</p></div></details>
 </article></div></div>
 </main>
 <footer><div class="wrap"><div class="flinks"><span class="gname">원소술사 키우기</span><a href="/wonso/notice/">공지사항</a><a href="/wonso/terms/">이용약관</a><a href="/wonso/privacy/" class="strong">개인정보처리방침</a><a href="/wonso/probability/">확률 정보</a><a href="/wonso/delete/">계정 삭제</a></div><div class="biz"><span>상호 키블로 (Kiblo)</span><span>대표 왕수연</span><span>사업자등록번호 613-41-01322</span><span>통신판매업 신고 제2025-용인처인-01375호</span><span>주소 경기도 화성시 동탄구 지산1길 12-2, 지하1층 O104호(영천동)</span><span>전화 070-8080-3587</span><span>이메일 <a href="mailto:kiblogames.official@gmail.com">kiblogames.official@gmail.com</a></span></div><div class="copy">© 2026 Kiblo Games. All rights reserved.</div></div></footer>
