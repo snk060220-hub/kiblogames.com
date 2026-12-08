@@ -118,6 +118,7 @@ a.gcard:hover{border-color:var(--gold)}
 .doc .prob th,.doc .prob td{text-align:center}
 .doc caption{font-weight:700;text-align:left;padding:4px 0}
 /* 확률 정보 (11-18, 사장님 "너무 한번에 많이 나오는데 … 항목별로 나눠져 있으면"): each 항목 a row that opens; a 항목 of many tables opens by 뽑기 레벨 */
+.doc .plang{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14.5px;margin:0 0 .6em}.doc .plang b{color:#1d1b2a}
 .doc .phint{color:#7a7499;font-size:14.5px;margin:.2em 0 1em}
 .doc details.psec{border:1px solid #dcd6f3;border-radius:12px;margin:10px 0;background:#fff;overflow:hidden}
 .doc details.psec>summary{list-style:none;cursor:pointer;padding:15px 44px 15px 16px;font-size:17px;font-weight:700;position:relative;background:#f7f5fd}
